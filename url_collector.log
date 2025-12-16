@@ -1,0 +1,174 @@
+2025-12-17 01:12:56,010 - INFO - ======================================================================
+2025-12-17 01:12:56,010 - INFO - URL Collector for Instagram Audio Reels
+2025-12-17 01:12:56,010 - INFO - ======================================================================
+2025-12-17 01:12:56,011 - INFO - Opening https://www.instagram.com/reels/audio/954419582949643
+2025-12-17 01:12:56,011 - INFO - Please LOGIN to Instagram when Chrome opens!
+2025-12-17 01:13:02,007 - INFO - Chrome opened - please LOG IN to Instagram if needed
+2025-12-17 01:13:02,008 - INFO - Waiting 15 seconds for you to login...
+2025-12-17 01:13:17,009 - INFO - Starting to scroll and collect URLs...
+2025-12-17 01:13:17,012 - WARNING - Error extracting URLs: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=143.0.7499.41)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a165d
+	0x7ff7bb98d202
+	0x7ff7bb9b27af
+	0x7ff7bba29a29
+	0x7ff7bba4a5c2
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:13:17,111 - ERROR - Error: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:13:23,225 - INFO - ======================================================================
+2025-12-17 01:13:23,226 - INFO - Step 1 complete! Collected 0 URLs
+2025-12-17 01:13:23,226 - INFO - Step 2: Run 'python scraper_simple.py' to extract data from each reel
+2025-12-17 01:13:23,226 - INFO - ======================================================================
+2025-12-17 01:13:46,783 - INFO - ======================================================================
+2025-12-17 01:13:46,784 - INFO - URL Collector for Instagram Audio Reels
+2025-12-17 01:13:46,784 - INFO - ======================================================================
+2025-12-17 01:13:46,785 - INFO - Opening https://www.instagram.com/reels/audio/954419582949643
+2025-12-17 01:13:46,785 - INFO - Please LOGIN to Instagram when Chrome opens!
+2025-12-17 01:13:52,980 - INFO - Chrome opened - please LOG IN to Instagram if needed
+2025-12-17 01:13:52,981 - INFO - Waiting 15 seconds for you to login...
+2025-12-17 01:14:07,982 - INFO - Starting to scroll and collect URLs...
+2025-12-17 01:14:07,986 - WARNING - Error extracting URLs: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=143.0.7499.41)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a165d
+	0x7ff7bb98d202
+	0x7ff7bb9b27af
+	0x7ff7bba29a29
+	0x7ff7bba4a5c2
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:14:08,029 - ERROR - Error: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:14:14,159 - INFO - ======================================================================
+2025-12-17 01:14:14,160 - INFO - Step 1 complete! Collected 0 URLs
+2025-12-17 01:14:14,161 - INFO - Step 2: Run 'python scraper_simple.py' to extract data from each reel
+2025-12-17 01:14:14,161 - INFO - ======================================================================
+2025-12-17 01:24:05,055 - INFO - ======================================================================
+2025-12-17 01:24:05,055 - INFO - URL Collector for Instagram Audio Reels
+2025-12-17 01:24:05,055 - INFO - ======================================================================
+2025-12-17 01:24:05,055 - INFO - Connecting to your existing Chrome instance...
+2025-12-17 01:24:05,055 - INFO - Make sure you have https://www.instagram.com/reels/audio/954419582949643 open!
+2025-12-17 01:24:06,612 - INFO - Opening https://www.instagram.com/reels/audio/954419582949643...
+2025-12-17 01:24:10,046 - INFO - Waiting for page to load...
+2025-12-17 01:24:18,047 - INFO - Starting to scroll and collect URLs...
+2025-12-17 01:24:18,051 - WARNING - Error extracting URLs: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=143.0.7499.41)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a165d
+	0x7ff7bb98d202
+	0x7ff7bb9b27af
+	0x7ff7bba29a29
+	0x7ff7bba4a5c2
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:24:18,118 - ERROR - Error: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:24:24,237 - INFO - ======================================================================
+2025-12-17 01:24:24,237 - INFO - Step 1 complete! Collected 0 URLs
+2025-12-17 01:24:24,238 - INFO - Step 2: Run 'python scraper_simple.py' to extract data from each reel
+2025-12-17 01:24:24,238 - INFO - ======================================================================

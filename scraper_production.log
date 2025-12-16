@@ -1,0 +1,408 @@
+2025-12-17 00:56:01,871 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 00:56:01,872 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 00:56:01,873 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 00:56:01,874 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 00:56:01,874 - __main__ - INFO - Attempting to connect to existing Chrome instance...
+2025-12-17 00:57:05,333 - __main__ - WARNING - Could not connect to existing Chrome: Message: session not created: cannot connect to chrome at 127.0.0.1:9222
+from chrome not reachable
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb99207e
+	0x7ff7bb9e61f0
+	0x7ff7bb9dafb8
+	0x7ff7bba30186
+	0x7ff7bba2fa06
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:57:05,335 - __main__ - INFO - Will launch new Chrome instance...
+2025-12-17 00:57:12,307 - __main__ - ERROR - Failed to initialize driver: Message: invalid argument: cannot parse capability: goog:chromeOptions
+from invalid argument: unrecognized chrome option: excludeSwitches
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a165d
+	0x7ff7bb9d1ddd
+	0x7ff7bb9cda21
+	0x7ff7bba2e36c
+	0x7ff7bba2dcfc
+	0x7ff7bba2fc48
+	0x7ff7bba2fa06
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:57:16,382 - __main__ - ERROR - Failed to initialize driver
+2025-12-17 00:57:34,086 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 00:57:34,086 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 00:57:34,087 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 00:57:34,087 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 00:57:34,087 - __main__ - INFO - Attempting to connect to existing Chrome instance...
+2025-12-17 00:58:37,598 - __main__ - WARNING - Could not connect to existing Chrome: Message: session not created: cannot connect to chrome at 127.0.0.1:9222
+from chrome not reachable
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb99207e
+	0x7ff7bb9e61f0
+	0x7ff7bb9dafb8
+	0x7ff7bba30186
+	0x7ff7bba2fa06
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:58:41,677 - __main__ - INFO - Launching new Chrome instance...
+2025-12-17 00:58:43,108 - __main__ - INFO - Chrome driver initialized
+2025-12-17 00:58:43,108 - __main__ - INFO - ======================================================================
+2025-12-17 00:58:43,108 - __main__ - INFO - Starting Instagram Audio Reel Scraper (Production)
+2025-12-17 00:58:43,108 - __main__ - INFO - ======================================================================
+2025-12-17 00:58:43,109 - __main__ - INFO - 
+[PHASE 1] Collecting reel URLs from audio page...
+2025-12-17 00:58:43,109 - __main__ - INFO - Opening audio page: https://www.instagram.com/reels/audio/954419582949643
+2025-12-17 00:58:53,645 - __main__ - INFO - [Scroll 0] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 00:58:55,663 - __main__ - INFO - [Scroll 1] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 00:58:55,725 - __main__ - WARNING - Error during scroll 1: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:58:57,726 - __main__ - INFO - [Scroll 1] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 00:58:57,728 - __main__ - WARNING - Error during scroll 1: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:58:59,729 - __main__ - INFO - [Scroll 1] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 00:58:59,731 - __main__ - WARNING - Error during scroll 1: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:01:24,249 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 01:01:24,249 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 01:01:24,250 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 01:01:24,250 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 01:01:24,250 - __main__ - INFO - Initializing Chrome driver...
+2025-12-17 01:01:25,825 - __main__ - INFO - Chrome driver initialized successfully
+2025-12-17 01:01:25,825 - __main__ - INFO - ======================================================================
+2025-12-17 01:01:25,825 - __main__ - INFO - Starting Instagram Audio Reel Scraper (Production)
+2025-12-17 01:01:25,826 - __main__ - INFO - ======================================================================
+2025-12-17 01:01:25,826 - __main__ - INFO - 
+[PHASE 1] Collecting reel URLs from audio page...
+2025-12-17 01:01:25,826 - __main__ - INFO - Opening audio page: https://www.instagram.com/reels/audio/954419582949643
+2025-12-17 01:01:36,135 - __main__ - INFO - [Scroll 0] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:01:36,250 - __main__ - WARNING - Error during scroll 0: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:01:38,254 - __main__ - INFO - [Scroll 0] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:01:38,256 - __main__ - WARNING - Error during scroll 0: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:01:40,258 - __main__ - INFO - [Scroll 0] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:01:40,260 - __main__ - WARNING - Error during scroll 0: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:01:48,120 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 01:01:48,121 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 01:01:48,122 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 01:01:48,123 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 01:01:48,123 - __main__ - INFO - Initializing Chrome driver...
+2025-12-17 01:01:49,609 - __main__ - INFO - Chrome driver initialized successfully
+2025-12-17 01:01:49,609 - __main__ - INFO - ======================================================================
+2025-12-17 01:01:49,609 - __main__ - INFO - Starting Instagram Audio Reel Scraper (Production)
+2025-12-17 01:01:49,610 - __main__ - INFO - ======================================================================
+2025-12-17 01:01:49,610 - __main__ - INFO - 
+[PHASE 1] Collecting reel URLs from audio page...
+2025-12-17 01:01:49,610 - __main__ - INFO - Opening audio page: https://www.instagram.com/reels/audio/954419582949643
+2025-12-17 01:01:57,409 - __main__ - INFO - [Scroll 0] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:01:59,438 - __main__ - INFO - [Scroll 1] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:02:01,467 - __main__ - INFO - [Scroll 2] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:02:03,488 - __main__ - INFO - [Scroll 3] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:02:03,556 - __main__ - WARNING - Error during scroll 3: Message: invalid session id
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb9e9d83
+	0x7ff7bba21ee2
+	0x7ff7bba1c500
+	0x7ff7bba1b6f0
+	0x7ff7bb96b325
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bb969cb8
+	0x7ff7bc03e9a8
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:02:05,562 - __main__ - INFO - [Scroll 3] Found: 0, New this session: 0, Already processed: 0
+2025-12-17 01:02:05,563 - __main__ - INFO - No new URLs found in 5 scrolls - end of page reached
+2025-12-17 01:02:05,563 - __main__ - INFO - Page scrolling complete. Found 0 new URLs
+2025-12-17 01:02:05,564 - __main__ - ERROR - No URLs found!
+2025-12-17 01:02:07,646 - __main__ - INFO - Driver closed
+2025-12-17 01:03:28,439 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 01:03:28,440 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 01:03:28,442 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 01:03:28,442 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 01:03:28,443 - __main__ - INFO - Attaching to existing Chrome instance...
+2025-12-17 01:04:31,961 - __main__ - ERROR - Failed to attach to Chrome: Message: session not created: cannot connect to chrome at 127.0.0.1:9222
+from chrome not reachable
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb99207e
+	0x7ff7bb9e61f0
+	0x7ff7bb9dafb8
+	0x7ff7bba30186
+	0x7ff7bba2fa06
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:04:31,962 - __main__ - INFO - Make sure Chrome is running with: chrome.exe --remote-debugging-port=9222
+2025-12-17 01:04:36,044 - __main__ - ERROR - Failed to initialize driver
+2025-12-17 01:06:57,083 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 01:06:57,084 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 01:06:57,086 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 01:06:57,086 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 01:06:57,087 - __main__ - INFO - Attaching to existing Chrome instance...
+2025-12-17 01:08:00,688 - __main__ - ERROR - Failed to attach to Chrome: Message: session not created: cannot connect to chrome at 127.0.0.1:9222
+from chrome not reachable
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a1465
+	0x7ff7bb99207e
+	0x7ff7bb9e61f0
+	0x7ff7bb9dafb8
+	0x7ff7bba30186
+	0x7ff7bba2fa06
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:08:00,690 - __main__ - INFO - Make sure Chrome is running with: chrome.exe --remote-debugging-port=9222
+2025-12-17 01:08:04,733 - __main__ - ERROR - Failed to initialize driver
+2025-12-17 01:09:48,176 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 01:09:48,177 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 01:09:48,179 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 01:09:48,179 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 01:09:48,179 - __main__ - INFO - Initializing Chrome driver with your profile...
+2025-12-17 01:09:51,169 - __main__ - ERROR - Failed to initialize driver: Message: session not created: Chrome failed to start: crashed.
+  (session not created: DevToolsActivePort file doesn't exist)
+  (The process started from chrome location C:\Program Files\Google\Chrome\Application\chrome.exe is no longer running, so ChromeDriver is assuming that Chrome has crashed.)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a165d
+	0x7ff7bb9e02a0
+	0x7ff7bb9db7dd
+	0x7ff7bba30186
+	0x7ff7bba2fa06
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:09:55,248 - __main__ - ERROR - Failed to initialize driver
+2025-12-17 01:10:15,513 - db_layer - INFO - Database initialized: audio_954419582949643.db
+2025-12-17 01:10:15,514 - proxy_rate_limit - INFO - No proxies provided - will make direct requests
+2025-12-17 01:10:15,515 - __main__ - INFO - Scraper initialized for audio 954419582949643
+2025-12-17 01:10:15,516 - __main__ - INFO - Resume: 0 reels already in DB
+2025-12-17 01:10:15,516 - __main__ - INFO - Initializing Chrome driver with your profile...
+2025-12-17 01:11:18,531 - __main__ - ERROR - Failed to initialize driver: Message: session not created: DevToolsActivePort file doesn't exist
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff7bbbc8245
+	0x7ff7bbbc82a0
+	0x7ff7bb9a165d
+	0x7ff7bb9e57e0
+	0x7ff7bb9e0c07
+	0x7ff7bb9db7dd
+	0x7ff7bba30186
+	0x7ff7bba2fa06
+	0x7ff7bb9eac29
+	0x7ff7bb9eba93
+	0x7ff7bbedffe0
+	0x7ff7bbeda920
+	0x7ff7bbef9086
+	0x7ff7bbbe5744
+	0x7ff7bbbee6ec
+	0x7ff7bbbd1964
+	0x7ff7bbbd1b15
+	0x7ff7bbbb7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 01:11:22,605 - __main__ - ERROR - Failed to initialize driver

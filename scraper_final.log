@@ -1,0 +1,165 @@
+2025-12-17 00:43:44,058 - INFO - ======================================================================
+2025-12-17 00:43:44,060 - INFO - Instagram Audio Reel Scraper - Final Version
+2025-12-17 00:43:44,060 - INFO - ======================================================================
+2025-12-17 00:43:44,061 - INFO - Loaded 0 existing posts
+2025-12-17 00:43:45,800 - INFO - Chrome driver initialized
+2025-12-17 00:43:45,800 - INFO - 
+--- PHASE 1: Scraping Reel Links ---
+2025-12-17 00:43:45,801 - INFO - Opening audio page...
+2025-12-17 00:43:57,596 - ERROR - Error during scraping: module 'selenium.webdriver.support.expected_conditions' has no attribute 'presence_of_any_elements_located'
+2025-12-17 00:43:57,601 - INFO - Progress saved: 0 posts
+2025-12-17 00:43:57,602 - INFO - 
+--- PHASE 2: Fetching Full Details ---
+2025-12-17 00:43:57,603 - INFO - Fetching full details for 0 reels...
+2025-12-17 00:43:57,605 - INFO - Progress saved: 0 posts
+2025-12-17 00:43:57,605 - INFO - 
+--- PHASE 3: Exporting ---
+2025-12-17 00:43:57,606 - WARNING - No posts to export
+2025-12-17 00:44:02,518 - INFO - Driver closed
+2025-12-17 00:44:02,519 - INFO - 
+======================================================================
+2025-12-17 00:44:02,519 - INFO - Done!
+2025-12-17 00:44:02,520 - INFO - ======================================================================
+2025-12-17 00:44:29,799 - INFO - ======================================================================
+2025-12-17 00:44:29,799 - INFO - Instagram Audio Reel Scraper - Final Version
+2025-12-17 00:44:29,800 - INFO - ======================================================================
+2025-12-17 00:44:29,800 - INFO - Loaded 0 existing posts
+2025-12-17 00:44:31,272 - INFO - Chrome driver initialized
+2025-12-17 00:44:31,272 - INFO - 
+--- PHASE 1: Scraping Reel Links ---
+2025-12-17 00:44:31,273 - INFO - Opening audio page...
+2025-12-17 00:44:49,559 - WARNING - Timeout waiting for content, continuing anyway...
+2025-12-17 00:44:52,586 - WARNING - Error extracting reels with JS: Message: javascript error: Unexpected token 'const'
+  (Session info: chrome=143.0.7499.41)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff79ab08245
+	0x7ff79ab082a0
+	0x7ff79a8e165d
+	0x7ff79a8e92cc
+	0x7ff79a8ec74e
+	0x7ff79a98c05f
+	0x7ff79a961fda
+	0x7ff79a98ac97
+	0x7ff79a92ac29
+	0x7ff79a92ba93
+	0x7ff79ae1ffe0
+	0x7ff79ae1a920
+	0x7ff79ae39086
+	0x7ff79ab25744
+	0x7ff79ab2e6ec
+	0x7ff79ab11964
+	0x7ff79ab11b15
+	0x7ff79aaf7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:44:52,596 - INFO - [Scroll 0] Total: 0 reels
+2025-12-17 00:44:53,635 - WARNING - Error extracting reels with JS: Message: javascript error: Unexpected token 'const'
+  (Session info: chrome=143.0.7499.41)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff79ab08245
+	0x7ff79ab082a0
+	0x7ff79a8e165d
+	0x7ff79a8e92cc
+	0x7ff79a8ec74e
+	0x7ff79a98c05f
+	0x7ff79a961fda
+	0x7ff79a98ac97
+	0x7ff79a92ac29
+	0x7ff79a92ba93
+	0x7ff79ae1ffe0
+	0x7ff79ae1a920
+	0x7ff79ae39086
+	0x7ff79ab25744
+	0x7ff79ab2e6ec
+	0x7ff79ab11964
+	0x7ff79ab11b15
+	0x7ff79aaf7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:44:53,636 - INFO - [Scroll 1] Total: 0 reels
+2025-12-17 00:44:54,667 - WARNING - Error extracting reels with JS: Message: javascript error: Unexpected token 'const'
+  (Session info: chrome=143.0.7499.41)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff79ab08245
+	0x7ff79ab082a0
+	0x7ff79a8e165d
+	0x7ff79a8e92cc
+	0x7ff79a8ec74e
+	0x7ff79a98c05f
+	0x7ff79a961fda
+	0x7ff79a98ac97
+	0x7ff79a92ac29
+	0x7ff79a92ba93
+	0x7ff79ae1ffe0
+	0x7ff79ae1a920
+	0x7ff79ae39086
+	0x7ff79ab25744
+	0x7ff79ab2e6ec
+	0x7ff79ab11964
+	0x7ff79ab11b15
+	0x7ff79aaf7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:44:54,668 - INFO - [Scroll 2] Total: 0 reels
+2025-12-17 00:44:54,669 - INFO - No new reels found in 3 scrolls - reached end
+2025-12-17 00:44:54,672 - INFO - Progress saved: 0 posts
+2025-12-17 00:44:54,672 - INFO - Scraping complete. Total: 0 reels
+2025-12-17 00:44:54,673 - INFO - 
+--- PHASE 2: Fetching Full Details ---
+2025-12-17 00:44:54,673 - INFO - Fetching full details for 0 reels...
+2025-12-17 00:44:54,675 - INFO - Progress saved: 0 posts
+2025-12-17 00:44:54,675 - INFO - 
+--- PHASE 3: Exporting ---
+2025-12-17 00:44:54,676 - WARNING - No posts to export
+2025-12-17 00:44:56,990 - INFO - Driver closed
+2025-12-17 00:44:56,991 - INFO - 
+======================================================================
+2025-12-17 00:44:56,992 - INFO - Done!
+2025-12-17 00:44:56,992 - INFO - ======================================================================
+2025-12-17 00:45:24,891 - INFO - ======================================================================
+2025-12-17 00:45:24,891 - INFO - Instagram Audio Reel Scraper - Final Version
+2025-12-17 00:45:24,891 - INFO - ======================================================================
+2025-12-17 00:45:24,892 - INFO - Loaded 0 existing posts
+2025-12-17 00:45:26,333 - INFO - Chrome driver initialized
+2025-12-17 00:45:26,334 - INFO - 
+--- PHASE 1: Scraping Reel Links ---
+2025-12-17 00:45:26,334 - INFO - Opening audio page...
+2025-12-17 00:45:41,798 - ERROR - Error during scraping: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=143.0.7499.41)
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff79ab08245
+	0x7ff79ab082a0
+	0x7ff79a8e165d
+	0x7ff79a8cd202
+	0x7ff79a8f27af
+	0x7ff79a969a29
+	0x7ff79a98a5c2
+	0x7ff79a92ac29
+	0x7ff79a92ba93
+	0x7ff79ae1ffe0
+	0x7ff79ae1a920
+	0x7ff79ae39086
+	0x7ff79ab25744
+	0x7ff79ab2e6ec
+	0x7ff79ab11964
+	0x7ff79ab11b15
+	0x7ff79aaf7842
+	0x7ff89d4fe8d7
+	0x7ff89e20c53c
+
+2025-12-17 00:45:41,800 - INFO - Progress saved: 0 posts
+2025-12-17 00:45:41,800 - INFO - 
+--- PHASE 2: Fetching Full Details ---
+2025-12-17 00:45:41,800 - INFO - Fetching full details for 0 reels...
+2025-12-17 00:45:41,801 - INFO - Progress saved: 0 posts
+2025-12-17 00:45:41,802 - INFO - 
+--- PHASE 3: Exporting ---
+2025-12-17 00:45:41,802 - WARNING - No posts to export

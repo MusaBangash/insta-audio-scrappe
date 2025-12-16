@@ -1,0 +1,12 @@
+2025-12-16 20:31:25,125 - ERROR - Selenium not installed. Install with: pip install selenium
+2025-12-16 20:32:51,035 - INFO - ============================================================
+2025-12-16 20:32:51,036 - INFO - Instagram Audio Track Reel Scraper (Selenium)
+2025-12-16 20:32:51,036 - INFO - ============================================================
+2025-12-16 20:33:20,145 - INFO - Chrome driver initialized
+2025-12-16 20:33:20,146 - INFO - Opening audio URL: https://www.instagram.com/reels/audio/954419582949643
+2025-12-16 20:34:07,609 - INFO - Reached end of page
+2025-12-16 20:34:07,619 - INFO - Progress saved: 0 posts
+2025-12-16 20:34:07,620 - INFO - Scrape complete. Total posts: 0
+2025-12-16 20:34:07,621 - WARNING - No posts to export
+2025-12-16 20:34:09,854 - INFO - Driver closed
+2025-12-16 20:34:09,855 - INFO - Done!

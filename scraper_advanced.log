@@ -1,0 +1,39 @@
+2025-12-17 00:40:49,424 - INFO - ======================================================================
+2025-12-17 00:40:49,425 - INFO - Instagram Audio Track Reel Scraper - Advanced
+2025-12-17 00:40:49,425 - INFO - ======================================================================
+2025-12-17 00:40:49,426 - INFO - Loaded 0 existing posts and 0 reel links
+2025-12-17 00:40:54,929 - INFO - Chrome driver initialized successfully
+2025-12-17 00:40:54,930 - INFO - 
+--- STEP 1: Collecting Reel Links ---
+2025-12-17 00:40:54,930 - INFO - Opening audio page: https://www.instagram.com/reels/audio/954419582949643
+2025-12-17 00:41:02,537 - INFO - Page loaded, starting to collect reel links...
+2025-12-17 00:41:02,576 - INFO - [Scroll 0] Total links: 0, New: 0
+2025-12-17 00:41:03,128 - INFO - [Scroll 1] Total links: 0, New: 0
+2025-12-17 00:41:03,665 - INFO - [Scroll 2] Total links: 0, New: 0
+2025-12-17 00:41:03,666 - INFO - No new links found in last 3 scrolls - reached end of page
+2025-12-17 00:41:03,666 - INFO - Finished scrolling. Collected 0 reel links
+2025-12-17 00:41:03,669 - INFO - Progress saved: 0 posts, 0 reel links
+2025-12-17 00:41:03,681 - INFO - 
+--- STEP 2: Fetching Reel Details ---
+2025-12-17 00:41:03,682 - ERROR - No reel links to process. Run collect_reel_links first.
+2025-12-17 00:41:03,683 - ERROR - Failed to process reel links
+2025-12-17 00:41:05,946 - INFO - Driver closed
+2025-12-17 00:41:32,227 - INFO - ======================================================================
+2025-12-17 00:41:32,228 - INFO - Instagram Audio Track Reel Scraper - Advanced
+2025-12-17 00:41:32,228 - INFO - ======================================================================
+2025-12-17 00:41:32,229 - INFO - Loaded 0 existing posts and 0 reel links
+2025-12-17 00:41:33,740 - INFO - Chrome driver initialized successfully
+2025-12-17 00:41:33,741 - INFO - 
+--- STEP 1: Collecting Reel Links ---
+2025-12-17 00:41:33,742 - INFO - Opening audio page: https://www.instagram.com/reels/audio/954419582949643
+2025-12-17 00:41:39,618 - INFO - Page loaded, starting to collect reel links...
+2025-12-17 00:41:39,645 - INFO - [Scroll 0] Total links: 0, New: 0
+2025-12-17 00:41:40,185 - INFO - [Scroll 1] Total links: 0, New: 0
+2025-12-17 00:41:40,728 - INFO - [Scroll 2] Total links: 0, New: 0
+2025-12-17 00:41:40,729 - INFO - No new links found in last 3 scrolls - reached end of page
+2025-12-17 00:41:40,729 - INFO - Finished scrolling. Collected 0 reel links
+2025-12-17 00:41:40,731 - INFO - Progress saved: 0 posts, 0 reel links
+2025-12-17 00:41:40,747 - INFO - 
+--- STEP 2: Fetching Reel Details ---
+2025-12-17 00:41:40,747 - ERROR - No reel links to process. Run collect_reel_links first.
+2025-12-17 00:41:40,748 - ERROR - Failed to process reel links
